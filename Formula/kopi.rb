@@ -7,21 +7,21 @@ class Kopi < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/keyute/kopi/releases/download/v0.11.1/kopi_0.11.1_darwin_arm64.tar.gz"
-      sha256 "2cf3aca01bab4f98fb13f33a05e7e8bce7cccae0730e47d45b7cc42db32158b2"
+      url "https://github.com/keyute/kopi/releases/download/v0.11.2/kopi_0.11.2_darwin_arm64.tar.gz"
+      sha256 "12645bfd9d69c676912f3adea8f2d2ea06ff45f5f5711069ba789d0b5f73a97d"
     else
-      url "https://github.com/keyute/kopi/releases/download/v0.11.1/kopi_0.11.1_darwin_amd64.tar.gz"
-      sha256 "daf4f75bd1b365d70a7156f1a9e2e729da8b824ceb3d3c0710b0293887f14df4"
+      url "https://github.com/keyute/kopi/releases/download/v0.11.2/kopi_0.11.2_darwin_amd64.tar.gz"
+      sha256 "feb03f3bd1fbff1145f3c6ee2bc4d92c53237c8330fb711458820fe728eb6443"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/keyute/kopi/releases/download/v0.11.1/kopi_0.11.1_linux_arm64.tar.gz"
-      sha256 "849b9a3b190f695aa02021df24bb492a021fa0ed699cf9f0e28b27f058c33bbe"
+      url "https://github.com/keyute/kopi/releases/download/v0.11.2/kopi_0.11.2_linux_arm64.tar.gz"
+      sha256 "482c6b53bddb00bc02de85fb7c724870b52d764a1903ce93c781b5a33dbec830"
     else
-      url "https://github.com/keyute/kopi/releases/download/v0.11.1/kopi_0.11.1_linux_amd64.tar.gz"
-      sha256 "1a96b4df1dd3c68eab94d4642d80f26e9e8fd215e0aa925967dd1bb3a8c6e985"
+      url "https://github.com/keyute/kopi/releases/download/v0.11.2/kopi_0.11.2_linux_amd64.tar.gz"
+      sha256 "e9b7de9adeb1c679873afd2b72d767e023d9e2da13f8adf930a1697ecf1a903b"
     end
   end
 
